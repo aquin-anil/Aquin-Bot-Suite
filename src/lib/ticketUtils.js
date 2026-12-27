@@ -479,7 +479,7 @@ async function refreshPanel(guild, config) {
 module.exports = { logTicketEvent, generateTranscript, generateAndSendTranscript, getSupportRoleIds, hasSupportRole, refreshPanel };
 
 /**
- * Project: Aquin Bot Suite
+ * Project: Vexora
  * Owner: Aquin Anil
  * Portfolio: https://v0-aquin.vercel.app
  * Maintained by Aquin Anil | Portfolio: https://v0-aquin.vercel.app

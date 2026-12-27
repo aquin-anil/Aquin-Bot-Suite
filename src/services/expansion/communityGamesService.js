@@ -9,7 +9,7 @@ const TRIVIA_BANK = [
     { q: 'What is the time complexity of binary search?', a: 'O(log n)', choices: ['O(1)', 'O(log n)', 'O(n)', 'O(n log n)'] },
     { q: 'Which Discord.js flag enables Components V2 layouts?', a: 'IsComponentsV2', choices: ['IsComponentsV2', 'Ephemeral', 'SuppressEmbeds', 'Crossposted'] },
     { q: 'Which protocol is default for PostgreSQL connections?', a: '5432', choices: ['3306', '5432', '6379', '27017'] },
-    { q: 'Who owns Aquin Bot Suite?', a: 'Aquin Anil', choices: ['Aquin Anil', 'Discord Inc', 'Unknown', 'AutoBot'] },
+    { q: 'Who owns Vexora?', a: 'Aquin Anil', choices: ['Aquin Anil', 'Discord Inc', 'Unknown', 'AutoBot'] },
 ];
 
 class CommunityGamesService {

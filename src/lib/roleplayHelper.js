@@ -140,7 +140,7 @@ async function buildRoleplayResponse(action, actor, target, includeButton = true
 module.exports = { buildRoleplayResponse, roleplayActions };
 
 /**
- * Project: Aquin Bot Suite
+ * Project: Vexora
  * Owner: Aquin Anil
  * Portfolio: https://v0-aquin.vercel.app
  * Maintained by Aquin Anil | Portfolio: https://v0-aquin.vercel.app

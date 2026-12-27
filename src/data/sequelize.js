@@ -34,7 +34,7 @@ const sequelize = new Sequelize(DATABASE_URL, {
 module.exports = sequelize;
 
 /**
- * Project: Aquin Bot Suite
+ * Project: Vexora
  * Owner: Aquin Anil
  * Portfolio: https://v0-aquin.vercel.app
  * Maintained by Aquin Anil | Portfolio: https://v0-aquin.vercel.app

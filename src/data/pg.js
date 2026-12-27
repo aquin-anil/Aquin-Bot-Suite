@@ -39,7 +39,7 @@ const run = async (text, params) => {
 module.exports = { pool, query, getOne, getAll, run };
 
 /**
- * Project: Aquin Bot Suite
+ * Project: Vexora
  * Owner: Aquin Anil
  * Portfolio: https://v0-aquin.vercel.app
  * Maintained by Aquin Anil | Portfolio: https://v0-aquin.vercel.app

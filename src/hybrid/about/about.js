@@ -21,14 +21,14 @@ module.exports = {
             title: `${BRANDING.suiteName} v${BRANDING.version}`,
             accentColor: BRANDING.accentColor,
             body: [
-                `Flagship All-In-One Discord Bot Suite combining **Enterprise Ticket AI**, **Multi-Provider AI Routing**, **Security & Trust Scoring**, **RPG Economy**, **Minecraft SMP Bridge**, and **Student Focus Mode**.`,
+                `All-in-one Discord bot combining **Enterprise Ticket AI**, **Multi-Provider AI Routing**, **Security & Trust Scoring**, **RPG Economy**, **Minecraft SMP Bridge**, and **Student Focus Mode**.`,
                 '',
                 `**Owner & Maintainer:** ${BRANDING.owner}`,
                 `**Portfolio:** ${BRANDING.portfolioUrl}`,
                 `**Version:** \`v${BRANDING.version}\``,
                 `**License:** ${BRANDING.licenseName}`,
                 '',
-                `All redesigned modules, UI layouts, branding, and new features are exclusively owned by **${BRANDING.owner}**. Mandatory upstream attribution notices are preserved in \`THIRD-PARTY-NOTICES\`.`,
+                `Vexora is maintained by **${BRANDING.owner}**. This project continues an existing codebase with permission; inherited and third-party materials remain subject to their applicable terms. See \`THIRD-PARTY-NOTICES.md\`.`,
             ].join('\n'),
             actionRows: [
                 buildButtonRow([

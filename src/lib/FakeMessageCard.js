@@ -321,7 +321,7 @@ instance.getThemeChoices = FakeMessageCard.getThemeChoices;
 module.exports = instance;
 
 /**
- * Project: Aquin Bot Suite
+ * Project: Vexora
  * Owner: Aquin Anil
  * Portfolio: https://v0-aquin.vercel.app
  * Maintained by Aquin Anil | Portfolio: https://v0-aquin.vercel.app

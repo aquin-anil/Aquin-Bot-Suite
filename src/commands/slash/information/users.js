@@ -18,7 +18,7 @@ const emojis = require('../../../emojis.json');
 module.exports = {
   data: new SlashCommandBuilder()
     .setName("users")
-    .setDescription("Checks total users of Aquin Bot Suite"),
+    .setDescription("Checks total users of Vexora"),
 
   async execute(interaction) {
     const { client } = interaction;
@@ -44,7 +44,7 @@ module.exports = {
 };
 
 /**
- * Project: Aquin Bot Suite
+ * Project: Vexora
  * Owner: Aquin Anil
  * Portfolio: https://v0-aquin.vercel.app
  * Maintained by Aquin Anil | Portfolio: https://v0-aquin.vercel.app

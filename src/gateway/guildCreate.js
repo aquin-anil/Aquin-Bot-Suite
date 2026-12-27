@@ -37,20 +37,27 @@ module.exports = {
                 )
                 .addTextDisplayComponents(
                     new TextDisplayBuilder().setContent(
-                        `> You can report any issues at my **[Support Server](${config.SUPPORT_SERVER})**.\n> You can use \`/help\` or \`${config.PREFIX}help\` to explore everything I can do!!`
-                    )
-                )
-                .addSeparatorComponents(
-                    new SeparatorBuilder().setSpacing(SeparatorSpacingSize.Small).setDivider(true)
-                )
-                .addActionRowComponents(
-                    new ActionRowBuilder().addComponents(
-                        new ButtonBuilder()
-                            .setLabel('Support Server')
-                            .setStyle(ButtonStyle.Link)
-                            .setURL(config.SUPPORT_SERVER)
+                        `> Use \`/help\` or \`${config.PREFIX}help\` to explore Vexora's commands.`
                     )
                 );
+
+            if (config.SUPPORT_SERVER) {
+                container
+                    .addSeparatorComponents(
+                        new SeparatorBuilder().setSpacing(SeparatorSpacingSize.Small).setDivider(true)
+                    )
+                    .addTextDisplayComponents(
+                        new TextDisplayBuilder().setContent(`> Need help? Visit the [Vexora Support Server](${config.SUPPORT_SERVER}).`)
+                    )
+                    .addActionRowComponents(
+                        new ActionRowBuilder().addComponents(
+                            new ButtonBuilder()
+                                .setLabel('Support Server')
+                                .setStyle(ButtonStyle.Link)
+                                .setURL(config.SUPPORT_SERVER)
+                        )
+                    );
+            }
 
             await owner.send({
                 components: [container],
@@ -63,7 +70,7 @@ module.exports = {
 };
 
 /**
- * Project: Aquin Bot Suite
+ * Project: Vexora
  * Owner: Aquin Anil
  * Portfolio: https://v0-aquin.vercel.app
  * Maintained by Aquin Anil | Portfolio: https://v0-aquin.vercel.app

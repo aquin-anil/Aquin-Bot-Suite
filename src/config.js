@@ -42,7 +42,7 @@ const ownerIds = (process.env.OWNER_IDS || process.env.OWNER_ID || '')
 module.exports = {
     BRANDING,
 
-    BOT_NAME: process.env.BOT_NAME || BRANDING.suiteName,
+    BOT_NAME: process.env.BOT_NAME || BRANDING.botName,
     BOT_TOKEN: process.env.BOT_TOKEN || '',
     CLIENT_ID: process.env.CLIENT_ID || '',
     OWNER_ID: ownerIds[0] || process.env.OWNER_ID || '',
@@ -51,7 +51,7 @@ module.exports = {
     PREFIX: process.env.DEFAULT_PREFIX || ',',
     DEFAULT_LOCALE: process.env.DEFAULT_LOCALE || 'en',
     PORTFOLIO_URL: BRANDING.portfolioUrl,
-    SUPPORT_SERVER: process.env.SUPPORT_SERVER || BRANDING.portfolioUrl,
+    SUPPORT_SERVER: process.env.SUPPORT_SERVER || BRANDING.supportServer,
 
     STATUS: {
         status: process.env.BOT_STATUS || 'online',
@@ -118,7 +118,7 @@ module.exports = {
     },
 
     AI_PROMPTS: {
-        SYSTEM_PROMPT: `You are ${BRANDING.shortName}, the intelligent AI assistant inside ${BRANDING.suiteName}, created and owned exclusively by ${BRANDING.owner} (${BRANDING.portfolioUrl}).
+        SYSTEM_PROMPT: `You are ${BRANDING.shortName}, the intelligent AI assistant inside ${BRANDING.suiteName}, maintained by ${BRANDING.owner} (${BRANDING.portfolioUrl}).
 
 IDENTITY:
 - Your name is ${BRANDING.shortName}. You are built and maintained by ${BRANDING.owner}.

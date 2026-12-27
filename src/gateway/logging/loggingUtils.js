@@ -65,7 +65,7 @@ async function fetchAuditLogEntry(guild, auditType, targetId, timeWindow = 10000
 module.exports = { getLogChannel, invalidateLoggingCache, fetchAuditLogExecutor, fetchAuditLogEntry };
 
 /**
- * Project: Aquin Bot Suite
+ * Project: Vexora
  * Owner: Aquin Anil
  * Portfolio: https://v0-aquin.vercel.app
  * Maintained by Aquin Anil | Portfolio: https://v0-aquin.vercel.app

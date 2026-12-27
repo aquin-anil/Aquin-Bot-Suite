@@ -1,29 +1,28 @@
 {
-  "name": "aquin-bot-suite",
-  "version": "2.0.0",
+  "name": "vexora-discord-bot",
+  "version": "2.0.2",
   "main": "src/client.js",
-  "homepage": "https://v0-aquin.vercel.app",
+  "homepage": "https://github.com/aquin-anil",
   "scripts": {
-    "start": "node src/client.js",
-    "check": "node -e \"require('./src/core/branding'); require('./src/config'); require('./src/repositories/databaseRepository'); console.log('Aquin Bot Suite core loaded OK')\""
+    "start": "node index.js",
+    "check": "node scripts/check.js",
+    "test": "node tests/suite.test.js"
   },
   "keywords": [
     "discord",
     "discord.js",
-    "all-in-one",
-    "ticket-ai",
-    "components-v2",
+    "moderation",
+    "tickets",
     "automod",
     "economy",
-    "minecraft",
-    "aquin-anil"
+    "ai",
+    "vexora"
   ],
   "author": "Aquin Anil",
   "license": "MIT",
-  "description": "Aquin Bot Suite — All-In-One Discord Bot Suite, managed and maintained by Aquin Anil.",
+  "description": "Vexora — an extensible all-in-one Discord bot maintained by Aquin Anil.",
   "overrides": {
-    "form-data": "^4.0.0",
-    "fs": "file:./stubs/fs"
+    "form-data": "^4.0.0"
   },
   "dependencies": {
     "@napi-rs/canvas": "^0.1.80",
@@ -40,5 +39,8 @@
     "uuid": "^13.0.0",
     "wikipedia": "^2.4.2",
     "youtube-search-api": "^2.0.1"
+  },
+  "engines": {
+    "node": ">=22.0.0"
   }
 }

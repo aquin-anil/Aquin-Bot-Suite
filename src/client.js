@@ -32,7 +32,7 @@ process.on('uncaughtException', (error) => {
 (async () => {
   await runEmojiSync();
 
-  global.aquin = {
+  global.vexora = {
     bot: { color: '#5865F2' },
     addons: {
       ai: { geminiApiKeys: null }
@@ -250,7 +250,7 @@ process.on('uncaughtException', (error) => {
 })();
 
 /**
- * Project: Aquin Bot Suite
+ * Project: Vexora
  * Owner: Aquin Anil
  * Portfolio: https://v0-aquin.vercel.app
  * Maintained by Aquin Anil | Portfolio: https://v0-aquin.vercel.app

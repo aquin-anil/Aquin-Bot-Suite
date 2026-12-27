@@ -14,7 +14,7 @@ const {
 
 module.exports = {
   name: "users",
-  description: "Checks total users of Aquin Bot Suite",
+  description: "Checks total users of Vexora",
   aliases: [],
 
   async execute(message, args) {
@@ -41,7 +41,7 @@ module.exports = {
 };
 
 /**
- * Project: Aquin Bot Suite
+ * Project: Vexora
  * Owner: Aquin Anil
  * Portfolio: https://v0-aquin.vercel.app
  * Maintained by Aquin Anil | Portfolio: https://v0-aquin.vercel.app

@@ -1,5 +1,5 @@
 /**
- * Aquin Bot Suite Console & File Logger
+ * Vexora Console & File Logger
  * Maintained by Aquin Anil | Portfolio: https://v0-aquin.vercel.app
  */
 

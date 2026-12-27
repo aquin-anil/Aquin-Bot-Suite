@@ -213,7 +213,7 @@ async function createHelpContainer(categoryKey = null, botAvatarURL, userAvatarU
                 new TextDisplayBuilder().setContent(
                     `- **Prefix for this server:** \`${guildPrefix}\`\n` +
                     `- **Set prefix with:** **/setprefix**\n` +
-                    `- **Join [Support Server](${config.SUPPORT_SERVER}) For Help**`
+                    (config.SUPPORT_SERVER ? `- **Join [Vexora Support Server](${config.SUPPORT_SERVER}) for help**` : '- **Support server:** Not configured yet')
                 )
             );
         if (botAvatarURL) {
@@ -435,7 +435,7 @@ module.exports = {
 };
 
 /**
- * Project: Aquin Bot Suite
+ * Project: Vexora
  * Owner: Aquin Anil
  * Portfolio: https://v0-aquin.vercel.app
  * Maintained by Aquin Anil | Portfolio: https://v0-aquin.vercel.app
