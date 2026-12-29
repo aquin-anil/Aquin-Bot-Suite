@@ -237,7 +237,7 @@ async function createHelpContainer(categoryKey = null, botAvatarURL, userAvatarU
 
         container
             .addTextDisplayComponents(
-                new TextDisplayBuilder().setContent(`# ${category.name}`)
+                new TextDisplayBuilder().setContent(`# ${category.name}\n-# ${category.description || 'Explore commands in this module'} · ${category.commands.length} commands`)
             )
             .addSeparatorComponents(new SeparatorBuilder().setSpacing(SeparatorSpacingSize.Small).setDivider(true));
 
@@ -258,7 +258,7 @@ async function createHelpContainer(categoryKey = null, botAvatarURL, userAvatarU
             container.addSectionComponents(commandsSection);
         } else {
             const commandsSection = new SectionBuilder();
-            const commandList = category.commands.map(cmd => `\`${cmd}\``).join(', ');
+            const commandList = category.commands.map((cmd, index) => `**${String(index + 1).padStart(2, '0')}**  \`${cmd}\``).join('\n');
             commandsSection.addTextDisplayComponents(
                 new TextDisplayBuilder().setContent(commandList)
             );
