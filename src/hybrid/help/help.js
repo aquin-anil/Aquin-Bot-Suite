@@ -201,19 +201,20 @@ async function createHelpContainer(categoryKey = null, botAvatarURL, userAvatarU
 
         const allCats = { ...categories, ...extraCategories };
         const categoryList = Object.values(allCats).map(cat => {
-            const emojiStr = cat.catEmoji && emojis[cat.catEmoji] ? emojis[cat.catEmoji] : '';
-            return `> ${emojiStr} \`»\` **${cat.name}**`;
-        }).join('\n');
+            const emojiStr = cat.catEmoji && emojis[cat.catEmoji] ? emojis[cat.catEmoji] : '•';
+            return `${emojiStr} **${cat.name}**  ·  ${cat.commands.length} commands\\n-# ${cat.description}`;
+        }).join('\\n\\n');
+        const totalCommands = Object.values(allCats).reduce((sum, cat) => sum + (cat.commands?.length || 0), 0);
 
         const headerSection = new SectionBuilder()
             .addTextDisplayComponents(
-                new TextDisplayBuilder().setContent(`### Hello, I'm ${botUsername}`)
+                new TextDisplayBuilder().setContent(`# ✦ ${botUsername} · Help Centre\\n-# Your command hub — browse modules or select a category below.`)
             )
             .addTextDisplayComponents(
                 new TextDisplayBuilder().setContent(
-                    `- **Prefix for this server:** \`${guildPrefix}\`\n` +
-                    `- **Set prefix with:** **/setprefix**\n` +
-                    (config.SUPPORT_SERVER ? `- **Join [Vexora Support Server](${config.SUPPORT_SERVER}) for help**` : '- **Support server:** Not configured yet')
+                    `**${Object.keys(allCats).length}** modules  ·  **${totalCommands}** listed commands\\n` +
+                    `**Server prefix**  \`${guildPrefix}\`   ·   **Change prefix**  \`/setprefix\`\\n` +
+                    (config.SUPPORT_SERVER ? `**Need assistance?** [Join the Vexora Support Server](${config.SUPPORT_SERVER})` : '**Support:** Not configured')
                 )
             );
         if (botAvatarURL) {
@@ -222,6 +223,10 @@ async function createHelpContainer(categoryKey = null, botAvatarURL, userAvatarU
 
         container
             .addSectionComponents(headerSection)
+            .addSeparatorComponents(new SeparatorBuilder().setSpacing(SeparatorSpacingSize.Small).setDivider(true))
+            .addTextDisplayComponents(
+                new TextDisplayBuilder().setContent('## Browse command modules\\n-# Choose a category from either menu to explore its commands.')
+            )
             .addTextDisplayComponents(
                 new TextDisplayBuilder().setContent(categoryList)
             )
