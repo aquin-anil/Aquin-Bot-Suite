@@ -1,0 +1,1479 @@
+{
+  "name": "Telegram Animated Emoji Effects",
+  "source": "https://github.com/ilyhalight/telegram-emoji-effects",
+  "source_manifest": "https://raw.githubusercontent.com/ilyhalight/telegram-emoji-effects/master/manifest.json",
+  "format": "animated-webp",
+  "note": "Remote catalogue only. The WebP media remains hosted by the original project; no Telegram media files are copied into this repository. Original emoji effects are sourced from Telegram; check Telegram terms before redistribution or commercial use.",
+  "emoji_count": 124,
+  "effect_count": 244,
+  "emojis": {
+    "🎉": [
+      {
+        "unicode": "U+1F389",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+1F389/0.webp"
+      }
+    ],
+    "1⃣": [
+      {
+        "unicode": "U+31_U+20E3",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+31_U+20E3/0.webp"
+      },
+      {
+        "unicode": "U+31_U+20E3",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+31_U+20E3/1.webp"
+      },
+      {
+        "unicode": "U+31_U+20E3",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+31_U+20E3/2.webp"
+      },
+      {
+        "unicode": "U+31_U+20E3",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+31_U+20E3/3.webp"
+      },
+      {
+        "unicode": "U+31_U+20E3",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+31_U+20E3/4.webp"
+      },
+      {
+        "unicode": "U+31_U+20E3",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+31_U+20E3/5.webp"
+      },
+      {
+        "unicode": "U+31_U+20E3",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+31_U+20E3/6.webp"
+      },
+      {
+        "unicode": "U+31_U+20E3",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+31_U+20E3/7.webp"
+      },
+      {
+        "unicode": "U+31_U+20E3",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+31_U+20E3/8.webp"
+      },
+      {
+        "unicode": "U+31_U+20E3",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+31_U+20E3/9.webp"
+      },
+      {
+        "unicode": "U+31_U+20E3",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+31_U+20E3/10.webp"
+      },
+      {
+        "unicode": "U+31_U+20E3",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+31_U+20E3/11.webp"
+      },
+      {
+        "unicode": "U+31_U+20E3",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+31_U+20E3/12.webp"
+      },
+      {
+        "unicode": "U+31_U+20E3",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+31_U+20E3/13.webp"
+      },
+      {
+        "unicode": "U+31_U+20E3",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+31_U+20E3/14.webp"
+      },
+      {
+        "unicode": "U+31_U+20E3",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+31_U+20E3/15.webp"
+      },
+      {
+        "unicode": "U+31_U+20E3",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+31_U+20E3/16.webp"
+      },
+      {
+        "unicode": "U+31_U+20E3",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+31_U+20E3/17.webp"
+      },
+      {
+        "unicode": "U+31_U+20E3",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+31_U+20E3/18.webp"
+      },
+      {
+        "unicode": "U+31_U+20E3",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+31_U+20E3/19.webp"
+      },
+      {
+        "unicode": "U+31_U+20E3",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+31_U+20E3/20.webp"
+      },
+      {
+        "unicode": "U+31_U+20E3",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+31_U+20E3/21.webp"
+      },
+      {
+        "unicode": "U+31_U+20E3",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+31_U+20E3/22.webp"
+      },
+      {
+        "unicode": "U+31_U+20E3",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+31_U+20E3/23.webp"
+      },
+      {
+        "unicode": "U+31_U+20E3",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+31_U+20E3/24.webp"
+      },
+      {
+        "unicode": "U+31_U+20E3",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+31_U+20E3/25.webp"
+      },
+      {
+        "unicode": "U+31_U+20E3",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+31_U+20E3/26.webp"
+      },
+      {
+        "unicode": "U+31_U+20E3",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+31_U+20E3/27.webp"
+      },
+      {
+        "unicode": "U+31_U+20E3",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+31_U+20E3/28.webp"
+      },
+      {
+        "unicode": "U+31_U+20E3",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+31_U+20E3/29.webp"
+      },
+      {
+        "unicode": "U+31_U+20E3",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+31_U+20E3/30.webp"
+      },
+      {
+        "unicode": "U+31_U+20E3",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+31_U+20E3/31.webp"
+      },
+      {
+        "unicode": "U+31_U+20E3",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+31_U+20E3/32.webp"
+      },
+      {
+        "unicode": "U+31_U+20E3",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+31_U+20E3/33.webp"
+      },
+      {
+        "unicode": "U+31_U+20E3",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+31_U+20E3/34.webp"
+      },
+      {
+        "unicode": "U+31_U+20E3",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+31_U+20E3/35.webp"
+      },
+      {
+        "unicode": "U+31_U+20E3",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+31_U+20E3/36.webp"
+      },
+      {
+        "unicode": "U+31_U+20E3",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+31_U+20E3/37.webp"
+      },
+      {
+        "unicode": "U+31_U+20E3",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+31_U+20E3/38.webp"
+      },
+      {
+        "unicode": "U+31_U+20E3",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+31_U+20E3/39.webp"
+      },
+      {
+        "unicode": "U+31_U+20E3",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+31_U+20E3/40.webp"
+      },
+      {
+        "unicode": "U+31_U+20E3",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+31_U+20E3/41.webp"
+      },
+      {
+        "unicode": "U+31_U+20E3",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+31_U+20E3/42.webp"
+      },
+      {
+        "unicode": "U+31_U+20E3",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+31_U+20E3/43.webp"
+      },
+      {
+        "unicode": "U+31_U+20E3",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+31_U+20E3/44.webp"
+      },
+      {
+        "unicode": "U+31_U+20E3",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+31_U+20E3/45.webp"
+      },
+      {
+        "unicode": "U+31_U+20E3",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+31_U+20E3/46.webp"
+      },
+      {
+        "unicode": "U+31_U+20E3",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+31_U+20E3/47.webp"
+      },
+      {
+        "unicode": "U+31_U+20E3",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+31_U+20E3/48.webp"
+      },
+      {
+        "unicode": "U+31_U+20E3",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+31_U+20E3/49.webp"
+      },
+      {
+        "unicode": "U+31_U+20E3",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+31_U+20E3/50.webp"
+      },
+      {
+        "unicode": "U+31_U+20E3",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+31_U+20E3/51.webp"
+      },
+      {
+        "unicode": "U+31_U+20E3",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+31_U+20E3/52.webp"
+      },
+      {
+        "unicode": "U+31_U+20E3",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+31_U+20E3/53.webp"
+      },
+      {
+        "unicode": "U+31_U+20E3",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+31_U+20E3/54.webp"
+      },
+      {
+        "unicode": "U+31_U+20E3",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+31_U+20E3/55.webp"
+      },
+      {
+        "unicode": "U+31_U+20E3",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+31_U+20E3/56.webp"
+      },
+      {
+        "unicode": "U+31_U+20E3",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+31_U+20E3/57.webp"
+      },
+      {
+        "unicode": "U+31_U+20E3",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+31_U+20E3/58.webp"
+      },
+      {
+        "unicode": "U+31_U+20E3",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+31_U+20E3/59.webp"
+      },
+      {
+        "unicode": "U+31_U+20E3",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+31_U+20E3/60.webp"
+      },
+      {
+        "unicode": "U+31_U+20E3",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+31_U+20E3/61.webp"
+      },
+      {
+        "unicode": "U+31_U+20E3",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+31_U+20E3/62.webp"
+      },
+      {
+        "unicode": "U+31_U+20E3",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+31_U+20E3/63.webp"
+      },
+      {
+        "unicode": "U+31_U+20E3",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+31_U+20E3/64.webp"
+      },
+      {
+        "unicode": "U+31_U+20E3",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+31_U+20E3/65.webp"
+      },
+      {
+        "unicode": "U+31_U+20E3",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+31_U+20E3/66.webp"
+      },
+      {
+        "unicode": "U+31_U+20E3",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+31_U+20E3/67.webp"
+      },
+      {
+        "unicode": "U+31_U+20E3",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+31_U+20E3/68.webp"
+      },
+      {
+        "unicode": "U+31_U+20E3",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+31_U+20E3/69.webp"
+      },
+      {
+        "unicode": "U+31_U+20E3",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+31_U+20E3/70.webp"
+      },
+      {
+        "unicode": "U+31_U+20E3",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+31_U+20E3/71.webp"
+      },
+      {
+        "unicode": "U+31_U+20E3",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+31_U+20E3/72.webp"
+      },
+      {
+        "unicode": "U+31_U+20E3",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+31_U+20E3/73.webp"
+      },
+      {
+        "unicode": "U+31_U+20E3",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+31_U+20E3/74.webp"
+      },
+      {
+        "unicode": "U+31_U+20E3",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+31_U+20E3/75.webp"
+      },
+      {
+        "unicode": "U+31_U+20E3",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+31_U+20E3/76.webp"
+      },
+      {
+        "unicode": "U+31_U+20E3",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+31_U+20E3/77.webp"
+      },
+      {
+        "unicode": "U+31_U+20E3",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+31_U+20E3/78.webp"
+      },
+      {
+        "unicode": "U+31_U+20E3",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+31_U+20E3/79.webp"
+      },
+      {
+        "unicode": "U+31_U+20E3",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+31_U+20E3/80.webp"
+      },
+      {
+        "unicode": "U+31_U+20E3",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+31_U+20E3/81.webp"
+      },
+      {
+        "unicode": "U+31_U+20E3",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+31_U+20E3/82.webp"
+      },
+      {
+        "unicode": "U+31_U+20E3",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+31_U+20E3/83.webp"
+      },
+      {
+        "unicode": "U+31_U+20E3",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+31_U+20E3/84.webp"
+      },
+      {
+        "unicode": "U+31_U+20E3",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+31_U+20E3/85.webp"
+      },
+      {
+        "unicode": "U+31_U+20E3",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+31_U+20E3/86.webp"
+      },
+      {
+        "unicode": "U+31_U+20E3",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+31_U+20E3/87.webp"
+      },
+      {
+        "unicode": "U+31_U+20E3",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+31_U+20E3/88.webp"
+      },
+      {
+        "unicode": "U+31_U+20E3",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+31_U+20E3/89.webp"
+      },
+      {
+        "unicode": "U+31_U+20E3",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+31_U+20E3/90.webp"
+      },
+      {
+        "unicode": "U+31_U+20E3",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+31_U+20E3/91.webp"
+      },
+      {
+        "unicode": "U+31_U+20E3",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+31_U+20E3/92.webp"
+      },
+      {
+        "unicode": "U+31_U+20E3",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+31_U+20E3/93.webp"
+      },
+      {
+        "unicode": "U+31_U+20E3",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+31_U+20E3/94.webp"
+      },
+      {
+        "unicode": "U+31_U+20E3",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+31_U+20E3/95.webp"
+      },
+      {
+        "unicode": "U+31_U+20E3",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+31_U+20E3/96.webp"
+      },
+      {
+        "unicode": "U+31_U+20E3",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+31_U+20E3/97.webp"
+      },
+      {
+        "unicode": "U+31_U+20E3",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+31_U+20E3/98.webp"
+      },
+      {
+        "unicode": "U+31_U+20E3",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+31_U+20E3/99.webp"
+      },
+      {
+        "unicode": "U+31_U+20E3",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+31_U+20E3/100.webp"
+      },
+      {
+        "unicode": "U+31_U+20E3",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+31_U+20E3/101.webp"
+      },
+      {
+        "unicode": "U+31_U+20E3",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+31_U+20E3/102.webp"
+      },
+      {
+        "unicode": "U+31_U+20E3",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+31_U+20E3/103.webp"
+      },
+      {
+        "unicode": "U+31_U+20E3",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+31_U+20E3/104.webp"
+      },
+      {
+        "unicode": "U+31_U+20E3",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+31_U+20E3/105.webp"
+      },
+      {
+        "unicode": "U+31_U+20E3",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+31_U+20E3/106.webp"
+      },
+      {
+        "unicode": "U+31_U+20E3",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+31_U+20E3/107.webp"
+      },
+      {
+        "unicode": "U+31_U+20E3",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+31_U+20E3/108.webp"
+      },
+      {
+        "unicode": "U+31_U+20E3",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+31_U+20E3/109.webp"
+      },
+      {
+        "unicode": "U+31_U+20E3",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+31_U+20E3/110.webp"
+      },
+      {
+        "unicode": "U+31_U+20E3",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+31_U+20E3/111.webp"
+      },
+      {
+        "unicode": "U+31_U+20E3",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+31_U+20E3/112.webp"
+      },
+      {
+        "unicode": "U+31_U+20E3",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+31_U+20E3/113.webp"
+      },
+      {
+        "unicode": "U+31_U+20E3",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+31_U+20E3/114.webp"
+      },
+      {
+        "unicode": "U+31_U+20E3",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+31_U+20E3/115.webp"
+      },
+      {
+        "unicode": "U+31_U+20E3",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+31_U+20E3/116.webp"
+      },
+      {
+        "unicode": "U+31_U+20E3",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+31_U+20E3/117.webp"
+      },
+      {
+        "unicode": "U+31_U+20E3",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+31_U+20E3/118.webp"
+      },
+      {
+        "unicode": "U+31_U+20E3",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+31_U+20E3/119.webp"
+      },
+      {
+        "unicode": "U+31_U+20E3",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+31_U+20E3/120.webp"
+      }
+    ],
+    "🎆": [
+      {
+        "unicode": "U+1F386",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+1F386/0.webp"
+      }
+    ],
+    "🎈": [
+      {
+        "unicode": "U+1F388",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+1F388/0.webp"
+      }
+    ],
+    "❤": [
+      {
+        "unicode": "U+2764",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+2764/0.webp"
+      }
+    ],
+    "💩": [
+      {
+        "unicode": "U+1F4A9",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+1F4A9/0.webp"
+      }
+    ],
+    "👍": [
+      {
+        "unicode": "U+1F44D",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+1F44D/0.webp"
+      }
+    ],
+    "🤎": [
+      {
+        "unicode": "U+1F90E",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+1F90E/0.webp"
+      }
+    ],
+    "🤍": [
+      {
+        "unicode": "U+1F90D",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+1F90D/0.webp"
+      }
+    ],
+    "💸": [
+      {
+        "unicode": "U+1F4B8",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+1F4B8/0.webp"
+      }
+    ],
+    "👎": [
+      {
+        "unicode": "U+1F44E",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+1F44E/0.webp"
+      }
+    ],
+    "😂": [
+      {
+        "unicode": "U+1F602",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+1F602/0.webp"
+      }
+    ],
+    "🤮": [
+      {
+        "unicode": "U+1F92E",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+1F92E/0.webp"
+      }
+    ],
+    "👻": [
+      {
+        "unicode": "U+1F47B",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+1F47B/0.webp"
+      }
+    ],
+    "🔥": [
+      {
+        "unicode": "U+1F525",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+1F525/0.webp"
+      }
+    ],
+    "😱": [
+      {
+        "unicode": "U+1F631",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+1F631/0.webp"
+      }
+    ],
+    "🤩": [
+      {
+        "unicode": "U+1F929",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+1F929/0.webp"
+      }
+    ],
+    "😭": [
+      {
+        "unicode": "U+1F62D",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+1F62D/0.webp"
+      }
+    ],
+    "😢": [
+      {
+        "unicode": "U+1F622",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+1F622/0.webp"
+      }
+    ],
+    "😁": [
+      {
+        "unicode": "U+1F601",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+1F601/0.webp"
+      }
+    ],
+    "❄": [
+      {
+        "unicode": "U+2744",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+2744/0.webp"
+      }
+    ],
+    "🤯": [
+      {
+        "unicode": "U+1F92F",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+1F92F/0.webp"
+      }
+    ],
+    "👏": [
+      {
+        "unicode": "U+1F44F",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+1F44F/0.webp"
+      }
+    ],
+    "🥰": [
+      {
+        "unicode": "U+1F970",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+1F970/0.webp"
+      }
+    ],
+    "🤬": [
+      {
+        "unicode": "U+1F92C",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+1F92C/0.webp"
+      }
+    ],
+    "🤔": [
+      {
+        "unicode": "U+1F914",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+1F914/0.webp"
+      }
+    ],
+    "🤡": [
+      {
+        "unicode": "U+1F921",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+1F921/0.webp"
+      }
+    ],
+    "🕊": [
+      {
+        "unicode": "U+1F54A",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+1F54A/0.webp"
+      }
+    ],
+    "🐳": [
+      {
+        "unicode": "U+1F433",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+1F433/0.webp"
+      }
+    ],
+    "👌": [
+      {
+        "unicode": "U+1F44C",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+1F44C/0.webp"
+      }
+    ],
+    "🥱": [
+      {
+        "unicode": "U+1F971",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+1F971/0.webp"
+      }
+    ],
+    "🥴": [
+      {
+        "unicode": "U+1F974",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+1F974/0.webp"
+      }
+    ],
+    "😍": [
+      {
+        "unicode": "U+1F60D",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+1F60D/0.webp"
+      }
+    ],
+    "❤‍🔥": [
+      {
+        "unicode": "U+2764_U+200D_U+1F525",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+2764_U+200D_U+1F525/0.webp"
+      }
+    ],
+    "🌚": [
+      {
+        "unicode": "U+1F31A",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+1F31A/0.webp"
+      }
+    ],
+    "🌭": [
+      {
+        "unicode": "U+1F32D",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+1F32D/0.webp"
+      }
+    ],
+    "💯": [
+      {
+        "unicode": "U+1F4AF",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+1F4AF/0.webp"
+      }
+    ],
+    "🙏": [
+      {
+        "unicode": "U+1F64F",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+1F64F/0.webp"
+      }
+    ],
+    "🤣": [
+      {
+        "unicode": "U+1F923",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+1F923/0.webp"
+      }
+    ],
+    "⚡": [
+      {
+        "unicode": "U+26A1",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+26A1/0.webp"
+      }
+    ],
+    "🍌": [
+      {
+        "unicode": "U+1F34C",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+1F34C/0.webp"
+      }
+    ],
+    "🏆": [
+      {
+        "unicode": "U+1F3C6",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+1F3C6/0.webp"
+      }
+    ],
+    "💔": [
+      {
+        "unicode": "U+1F494",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+1F494/0.webp"
+      }
+    ],
+    "🤨": [
+      {
+        "unicode": "U+1F928",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+1F928/0.webp"
+      }
+    ],
+    "😐": [
+      {
+        "unicode": "U+1F610",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+1F610/0.webp"
+      }
+    ],
+    "🍓": [
+      {
+        "unicode": "U+1F353",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+1F353/0.webp"
+      }
+    ],
+    "🍾": [
+      {
+        "unicode": "U+1F37E",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+1F37E/0.webp"
+      }
+    ],
+    "💋": [
+      {
+        "unicode": "U+1F48B",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+1F48B/0.webp"
+      }
+    ],
+    "🖕": [
+      {
+        "unicode": "U+1F595",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+1F595/0.webp"
+      }
+    ],
+    "😈": [
+      {
+        "unicode": "U+1F608",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+1F608/0.webp"
+      }
+    ],
+    "😴": [
+      {
+        "unicode": "U+1F634",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+1F634/0.webp"
+      }
+    ],
+    "🤓": [
+      {
+        "unicode": "U+1F913",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+1F913/0.webp"
+      }
+    ],
+    "👨‍💻": [
+      {
+        "unicode": "U+1F468_U+200D_U+1F4BB",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+1F468_U+200D_U+1F4BB/0.webp"
+      }
+    ],
+    "👀": [
+      {
+        "unicode": "U+1F440",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+1F440/0.webp"
+      }
+    ],
+    "🎃": [
+      {
+        "unicode": "U+1F383",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+1F383/0.webp"
+      }
+    ],
+    "✍": [
+      {
+        "unicode": "U+270D",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+270D/0.webp"
+      }
+    ],
+    "🤗": [
+      {
+        "unicode": "U+1F917",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+1F917/0.webp"
+      }
+    ],
+    "🤝": [
+      {
+        "unicode": "U+1F91D",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+1F91D/0.webp"
+      }
+    ],
+    "🫡": [
+      {
+        "unicode": "U+1FAE1",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+1FAE1/0.webp"
+      }
+    ],
+    "😇": [
+      {
+        "unicode": "U+1F607",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+1F607/0.webp"
+      }
+    ],
+    "😨": [
+      {
+        "unicode": "U+1F628",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+1F628/0.webp"
+      }
+    ],
+    "🙈": [
+      {
+        "unicode": "U+1F648",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+1F648/0.webp"
+      }
+    ],
+    "☃": [
+      {
+        "unicode": "U+2603",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+2603/0.webp"
+      }
+    ],
+    "🎄": [
+      {
+        "unicode": "U+1F384",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+1F384/0.webp"
+      }
+    ],
+    "🎅": [
+      {
+        "unicode": "U+1F385",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+1F385/0.webp"
+      }
+    ],
+    "💅": [
+      {
+        "unicode": "U+1F485",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+1F485/0.webp"
+      }
+    ],
+    "🗿": [
+      {
+        "unicode": "U+1F5FF",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+1F5FF/0.webp"
+      }
+    ],
+    "🤪": [
+      {
+        "unicode": "U+1F92A",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+1F92A/0.webp"
+      }
+    ],
+    "🆒": [
+      {
+        "unicode": "U+1F192",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+1F192/0.webp"
+      }
+    ],
+    "🙊": [
+      {
+        "unicode": "U+1F64A",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+1F64A/0.webp"
+      }
+    ],
+    "🙉": [
+      {
+        "unicode": "U+1F649",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+1F649/0.webp"
+      }
+    ],
+    "😘": [
+      {
+        "unicode": "U+1F618",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+1F618/0.webp"
+      }
+    ],
+    "🦄": [
+      {
+        "unicode": "U+1F984",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+1F984/0.webp"
+      }
+    ],
+    "💘": [
+      {
+        "unicode": "U+1F498",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+1F498/0.webp"
+      }
+    ],
+    "💊": [
+      {
+        "unicode": "U+1F48A",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+1F48A/0.webp"
+      }
+    ],
+    "👾": [
+      {
+        "unicode": "U+1F47E",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+1F47E/0.webp"
+      }
+    ],
+    "😎": [
+      {
+        "unicode": "U+1F60E",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+1F60E/0.webp"
+      }
+    ],
+    "🤷": [
+      {
+        "unicode": "U+1F937",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+1F937/0.webp"
+      }
+    ],
+    "😡": [
+      {
+        "unicode": "U+1F621",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+1F621/0.webp"
+      }
+    ],
+    "🤷‍♀": [
+      {
+        "unicode": "U+1F937_U+200D_U+2640",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+1F937_U+200D_U+2640/0.webp"
+      }
+    ],
+    "🤷‍♂": [
+      {
+        "unicode": "U+1F937_U+200D_U+2642",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+1F937_U+200D_U+2642/0.webp"
+      }
+    ],
+    "✅": [
+      {
+        "unicode": "U+2705",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+2705/0.webp"
+      }
+    ],
+    "✨": [
+      {
+        "unicode": "U+2728",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+2728/0.webp"
+      }
+    ],
+    "🏴‍☠": [
+      {
+        "unicode": "U+1F3F4_U+200D_U+2620",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+1F3F4_U+200D_U+2620/0.webp"
+      }
+    ],
+    "👑": [
+      {
+        "unicode": "U+1F451",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+1F451/0.webp"
+      }
+    ],
+    "🔝": [
+      {
+        "unicode": "U+1F51D",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+1F51D/0.webp"
+      }
+    ],
+    "🔞": [
+      {
+        "unicode": "U+1F51E",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+1F51E/0.webp"
+      }
+    ],
+    "🤕": [
+      {
+        "unicode": "U+1F915",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+1F915/0.webp"
+      }
+    ],
+    "🤥": [
+      {
+        "unicode": "U+1F925",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+1F925/0.webp"
+      }
+    ],
+    "🥳": [
+      {
+        "unicode": "U+1F973",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+1F973/0.webp"
+      }
+    ],
+    "🫨": [
+      {
+        "unicode": "U+1FAE8",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+1FAE8/0.webp"
+      }
+    ],
+    "🎂": [
+      {
+        "unicode": "U+1F382",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+1F382/0.webp"
+      }
+    ],
+    "🪩": [
+      {
+        "unicode": "U+1FAA9",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+1FAA9/0.webp"
+      }
+    ],
+    "🫵": [
+      {
+        "unicode": "U+1FAF5",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+1FAF5/0.webp"
+      }
+    ],
+    "🥶": [
+      {
+        "unicode": "U+1F976",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+1F976/0.webp"
+      }
+    ],
+    "🤑": [
+      {
+        "unicode": "U+1F911",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+1F911/0.webp"
+      }
+    ],
+    "💐": [
+      {
+        "unicode": "U+1F490",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+1F490/0.webp"
+      }
+    ],
+    "👮‍♂": [
+      {
+        "unicode": "U+1F46E_U+200D_U+2642",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+1F46E_U+200D_U+2642/0.webp"
+      }
+    ],
+    "💃": [
+      {
+        "unicode": "U+1F483",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+1F483/0.webp"
+      }
+    ],
+    "🕺": [
+      {
+        "unicode": "U+1F57A",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+1F57A/0.webp"
+      }
+    ],
+    "☝": [
+      {
+        "unicode": "U+261D",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+261D/0.webp"
+      }
+    ],
+    "✌": [
+      {
+        "unicode": "U+270C",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+270C/0.webp"
+      }
+    ],
+    "👅": [
+      {
+        "unicode": "U+1F445",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+1F445/0.webp"
+      }
+    ],
+    "🤒": [
+      {
+        "unicode": "U+1F912",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+1F912/0.webp"
+      }
+    ],
+    "🤘": [
+      {
+        "unicode": "U+1F918",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+1F918/0.webp"
+      }
+    ],
+    "🫠": [
+      {
+        "unicode": "U+1FAE0",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+1FAE0/0.webp"
+      }
+    ],
+    "💥": [
+      {
+        "unicode": "U+1F4A5",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+1F4A5/0.webp"
+      }
+    ],
+    "🤭": [
+      {
+        "unicode": "U+1F92D",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+1F92D/0.webp"
+      }
+    ],
+    "🥵": [
+      {
+        "unicode": "U+1F975",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+1F975/0.webp"
+      }
+    ],
+    "💎": [
+      {
+        "unicode": "U+1F48E",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+1F48E/0.webp"
+      }
+    ],
+    "🫶": [
+      {
+        "unicode": "U+1FAF6",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+1FAF6/0.webp"
+      }
+    ],
+    "😊": [
+      {
+        "unicode": "U+1F60A",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+1F60A/0.webp"
+      }
+    ],
+    "🐾": [
+      {
+        "unicode": "U+1F43E",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+1F43E/0.webp"
+      }
+    ],
+    "👋": [
+      {
+        "unicode": "U+1F44B",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+1F44B/0.webp"
+      }
+    ],
+    "🖖": [
+      {
+        "unicode": "U+1F596",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+1F596/0.webp"
+      }
+    ],
+    "🤦‍♂": [
+      {
+        "unicode": "U+1F926_U+200D_U+2642",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+1F926_U+200D_U+2642/0.webp"
+      }
+    ],
+    "🤦": [
+      {
+        "unicode": "U+1F926",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+1F926/0.webp"
+      }
+    ],
+    "🤦‍♀": [
+      {
+        "unicode": "U+1F926_U+200D_U+2640",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+1F926_U+200D_U+2640/0.webp"
+      }
+    ],
+    "😫": [
+      {
+        "unicode": "U+1F62B",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+1F62B/0.webp"
+      }
+    ],
+    "😵‍💫": [
+      {
+        "unicode": "U+1F635_U+200D_U+1F4AB",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+1F635_U+200D_U+1F4AB/0.webp"
+      }
+    ],
+    "🫦": [
+      {
+        "unicode": "U+1FAE6",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+1FAE6/0.webp"
+      }
+    ],
+    "🤌": [
+      {
+        "unicode": "U+1F90C",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+1F90C/0.webp"
+      }
+    ],
+    "🎊": [
+      {
+        "unicode": "U+1F38A",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+1F38A/0.webp"
+      }
+    ],
+    "🍆": [
+      {
+        "unicode": "U+1F346",
+        "type": "animated",
+        "url": "https://media.githubusercontent.com/media/ilyhalight/telegram-emoji-effects/master/webp/U+1F346/0.webp"
+      }
+    ]
+  }
+}
