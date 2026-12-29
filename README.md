@@ -63,7 +63,7 @@ flowchart TD
 
 ## Requirements
 
-- Node.js 20 or newer (recommended)
+- Node.js 22 LTS or newer (required by `package.json`)
 - npm
 - A Discord application and bot token
 - PostgreSQL if using database-backed features
@@ -74,8 +74,9 @@ flowchart TD
 git clone <your-Vexora-repository-url>
 cd vexora
 npm install
-npm start
 cp .env.example .env
+# Edit .env with your credentials before starting
+npm start
 ```
 
 Edit `.env` with your own credentials. Never commit the `.env` file. Configure only the integrations you intend to use.
