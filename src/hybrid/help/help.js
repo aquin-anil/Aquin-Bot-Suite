@@ -202,18 +202,18 @@ async function createHelpContainer(categoryKey = null, botAvatarURL, userAvatarU
         const allCats = { ...categories, ...extraCategories };
         const categoryList = Object.values(allCats).map(cat => {
             const emojiStr = cat.catEmoji && emojis[cat.catEmoji] ? emojis[cat.catEmoji] : '•';
-            return `${emojiStr} **${cat.name}**  ·  ${cat.commands.length} commands\\n-# ${cat.description}`;
-        }).join('\\n\\n');
+            return `${emojiStr} **${cat.name}**  ·  ${cat.commands.length} commands\n-# ${cat.description}`;
+        }).join('\n\n');
         const totalCommands = Object.values(allCats).reduce((sum, cat) => sum + (cat.commands?.length || 0), 0);
 
         const headerSection = new SectionBuilder()
             .addTextDisplayComponents(
-                new TextDisplayBuilder().setContent(`# ✦ ${botUsername} · Help Centre\\n-# Your command hub — browse modules or select a category below.`)
+                new TextDisplayBuilder().setContent(`# ✦ ${botUsername} · Help Centre\n-# Your command hub — browse modules or select a category below.`)
             )
             .addTextDisplayComponents(
                 new TextDisplayBuilder().setContent(
-                    `**${Object.keys(allCats).length}** modules  ·  **${totalCommands}** listed commands\\n` +
-                    `**Server prefix**  \`${guildPrefix}\`   ·   **Change prefix**  \`/setprefix\`\\n` +
+                    `**${Object.keys(allCats).length}** modules  ·  **${totalCommands}** listed commands\n` +
+                    `**Server prefix**  \`${guildPrefix}\`   ·   **Change prefix**  \`/setprefix\`\n` +
                     (config.SUPPORT_SERVER ? `**Need assistance?** [Join the Vexora Support Server](${config.SUPPORT_SERVER})` : '**Support:** Not configured')
                 )
             );
