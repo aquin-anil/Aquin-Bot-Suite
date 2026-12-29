@@ -53,21 +53,25 @@ class CommunityEconomyService {
 
     addXp(guildId, userId, amount = 15, source = 'text') {
         const profile = this.getProfile(guildId, userId);
+        const safeAmount = Number(amount);
+        if (!Number.isFinite(safeAmount) || safeAmount <= 0) {
+            throw new TypeError('XP amount must be a positive finite number.');
+        }
         const mult = source === 'voice' ? 1.25 : 1;
-        profile.xp += Math.round(amount * mult);
+        profile.xp += Math.round(safeAmount * mult);
         const leveledUp = this._recalcLevel(profile);
         return { xp: profile.xp, level: profile.level, leveledUp };
     }
 
     _recalcLevel(profile) {
-        const needed = profile.level * 150;
-        if (profile.xp >= needed) {
-            profile.xp -= needed;
+        let leveledUp = false;
+        while (profile.xp >= profile.level * 150) {
+            profile.xp -= profile.level * 150;
             profile.level += 1;
             profile.battlePassTier = Math.floor(profile.level / 2) + 1;
-            return true;
+            leveledUp = true;
         }
-        return false;
+        return leveledUp;
     }
 
     feedGuildPet(guildId, xpGain = 25) {
