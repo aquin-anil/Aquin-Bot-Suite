@@ -163,6 +163,11 @@ test('TrustScore, TicketAI KB, Economy & i18n packs', () => {
     ticketAiService.recordRating({ guildId: 'g1', ticketId: 't1', userId: 'u1', stars: 5 });
     assert.strictEqual(ticketAiService.getAverageRating('g1').average, 5);
     assert.strictEqual(communityEconomyService.claimDaily('g1', 'eco_u1').claimed, true);
+    const xpResult = communityEconomyService.addXp('g1', 'xp_regression_user', 1000);
+    assert.strictEqual(xpResult.level, 4);
+    assert.strictEqual(xpResult.xp, 100);
+    assert.strictEqual(xpResult.leveledUp, true);
+    assert.throws(() => communityEconomyService.addXp('g1', 'xp_regression_user', -5), /positive finite number/);
     assert.ok(t('welcomeTitle', 'ml').includes('Vexora'));
     assert.ok(t('welcomeTitle', 'hi').includes('Vexora'));
 });
