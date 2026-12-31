@@ -39,6 +39,7 @@
 - [Project structure](#-project-structure)
 - [Development checks](#-development-checks)
 - [Roadmap](#-roadmap)
+- [55-feature expansion roadmap](docs/FEATURE-ROADMAP.md)
 - [Contributing](#-contributing)
 - [Security](#-security)
 - [Credits and license](#-credits-and-license)
@@ -281,13 +282,10 @@ npm test
 
 ## 🗺️ Roadmap
 
-This is a living project. Planned improvements should be tracked through GitHub Issues and discussed before implementation.
+VEXORA's proposed expansion is documented in the **[55-feature expansion roadmap](docs/FEATURE-ROADMAP.md)**. It covers AI-powered assistance, advanced server management, community systems, dashboard and automation ideas, Minecraft integration, developer infrastructure and premium Discord interactions.
 
-- [ ] Expand setup and troubleshooting documentation
-- [ ] Add verified screenshots and feature demonstrations
-- [ ] Continue improving command discoverability and help documentation
-- [ ] Expand automated tests for core modules and integrations
-- [ ] Improve contributor documentation and module guides
+> [!IMPORTANT]
+> These are planned proposals, not implemented-feature claims. Work will be delivered in phases after source-code audits, with permission checks, guild isolation and regression tests.
 
 Have an idea? [Open a feature request](https://github.com/aquin-anil/vexora/issues/new/choose) or start a discussion through the repository.
 
