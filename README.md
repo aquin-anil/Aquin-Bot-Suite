@@ -1,85 +1,187 @@
 <div align="center">
-  <img src="assets/vexora-mark.svg" width="112" alt="Vexora logo" />
+  <img src="assets/vexora-mark.svg" width="112" alt="VEXORA logo" />
   <h1>VEXORA</h1>
-  <p><strong>One bot. A complete community toolkit.</strong></p>
-  <p>Modular all-in-one Discord bot for moderation, automation, support, community tools and AI-assisted workflows.</p>
+  <p><strong>Your Discord community. One modular control centre.</strong></p>
+  <p>An extensible all-in-one Discord bot for moderation, support, automation, community engagement and AI-assisted workflows.</p>
+
   <p>
-    <a href="https://github.com/aquin-anil">GitHub</a> ·
-    <a href="https://v0-aquin.vercel.app">Maintainer portfolio</a>
+    <a href="https://github.com/aquin-anil/vexora"><img src="https://img.shields.io/github/stars/aquin-anil/vexora?style=for-the-badge&logo=github&color=8b5cf6" alt="GitHub stars" /></a>
+    <a href="https://github.com/aquin-anil/vexora/releases"><img src="https://img.shields.io/github/v/release/aquin-anil/vexora?style=for-the-badge&color=6366f1" alt="Latest release" /></a>
+    <img src="https://img.shields.io/badge/Node.js-%3E%3D22-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js 22 or newer" />
+    <img src="https://img.shields.io/badge/Discord.js-v14-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord.js 14" />
+    <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-16a34a?style=for-the-badge" alt="MIT license" /></a>
   </p>
-  <img src="https://img.shields.io/badge/version-2.0.2-5865F2?style=for-the-badge" alt="Version 2.0.0" />
-  <img src="https://img.shields.io/badge/Discord.js-14-5865F2?style=for-the-badge&logo=discord" alt="Discord.js 14" />
-  <img src="https://img.shields.io/badge/license-MIT-2ea44f?style=for-the-badge" alt="MIT License" />
+
+  <p>
+    <a href="#-overview">Explore</a> ·
+    <a href="#-features">Features</a> ·
+    <a href="#-getting-started">Get started</a> ·
+    <a href="#-configuration">Configuration</a> ·
+    <a href="#-contributing">Contribute</a>
+  </p>
 </div>
 
 ---
 
-## About
+## 🧭 Navigation
 
-**Vexora** is an extensible Discord bot project maintained by **Aquin Anil**. This release continues an existing bot codebase that has been transformed with permission. The project preserves inherited functionality while establishing a new name, centralized branding, documentation and release workflow. The maintainer does not claim sole authorship of inherited or third-party components.
+<details open>
+  <summary><strong>Open the README contents</strong></summary>
 
-## Feature areas
+- [Overview](#-overview)
+- [Feature catalogue](#-features)
+- [Architecture](#-architecture)
+- [Requirements](#-requirements)
+- [Getting started](#-getting-started)
+- [Configuration](#-configuration)
+- [Commands](#-commands)
+- [Deployment](#-deployment)
+- [Project structure](#-project-structure)
+- [Development checks](#-development-checks)
+- [Roadmap](#-roadmap)
+- [Contributing](#-contributing)
+- [Security](#-security)
+- [Credits and license](#-credits-and-license)
 
-The source tree includes modules for the following feature areas (availability and configuration depend on the individual module):
+</details>
 
-- Moderation, automod, antinuke and logging
-- Tickets and support workflows, including ticket AI services
-- Slash, prefix and hybrid command systems
-- Welcome, farewell, reaction roles and community utilities
-- Economy, profiles, games and engagement features
-- Automation, backups, analytics and trust scoring
-- Multi-provider AI routing and optional external integrations
-- Minecraft server status bridge and study/focus utilities
+## ✨ Overview
 
-See `src/commands`, `src/hybrid`, `src/services` and `src/events` for the implementation.
+**VEXORA** is a modular Discord bot project maintained by **[Aquin Anil](https://github.com/aquin-anil)**. It brings multiple community-management feature areas together in one configurable codebase, with optional integrations for AI providers, databases and external services.
 
-## Requirements
+The project continues an existing bot codebase that has been transformed with permission. It preserves inherited functionality while establishing VEXORA's own project identity, centralized branding, documentation and release workflow. The maintainer does not claim sole authorship of inherited or third-party components.
 
-- Node.js 22 LTS or newer
-- A Discord application/bot token
-- PostgreSQL database (for modules that use persistent storage)
+> [!NOTE]
+> Feature availability depends on the relevant module, environment variables, Discord permissions/intents and external service configuration. The catalogue below describes feature areas present in the source tree; it is not a guarantee that every integration is enabled by default.
 
-## Technology
+## 🚀 Features
 
-- Node.js (CommonJS)
-- Discord.js 14
-- PostgreSQL via `pg` and Sequelize
-- Optional external AI and search providers configured through environment variables
+<details open>
+  <summary><strong>🛡️ Moderation, safety and server operations</strong></summary>
 
-## Architecture overview
+- Moderation command modules
+- Automod and antinuke feature areas
+- Server event and activity logging
+- Trust and security scoring modules
+
+</details>
+
+<details>
+  <summary><strong>🎫 Support and ticket workflows</strong></summary>
+
+- Ticket and support modules
+- Ticket AI-related services and configurable first-response workflows
+- Ticket inactivity and service-level configuration options
+
+</details>
+
+<details>
+  <summary><strong>🤖 AI and external integrations</strong></summary>
+
+- Multi-provider AI routing configuration
+- Provider options represented in the environment template, including OpenRouter, Groq, Gemini and Hugging Face
+- Optional web-search integration
+- Configurable provider order and usage limits
+
+</details>
+
+<details>
+  <summary><strong>🌐 Community and engagement</strong></summary>
+
+- Welcome and farewell modules
+- Reaction roles
+- Economy, profiles and game-related feature areas
+- Automation and analytics modules
+
+</details>
+
+<details>
+  <summary><strong>🎮 Gaming and productivity</strong></summary>
+
+- Minecraft server status bridge configuration
+- Study and focus utility feature areas
+- Creator and builder radar / studio bridge configuration
+
+</details>
+
+<details>
+  <summary><strong>⌨️ Command experience</strong></summary>
+
+- Slash command modules
+- Prefix command modules
+- Hybrid command support
+- Interactive help centre for discovering available commands
+
+</details>
+
+## 🧩 Architecture
+
+The diagram below shows the high-level flow of the application. Individual modules may use only the services they need.
 
 ```mermaid
 flowchart TD
-  Discord[Discord Gateway] --> Client[src/client.js]
-  Client --> Loader[Command and Event Loaders]
-  Loader --> Commands[Prefix / Slash / Hybrid Commands]
-  Commands --> Services[Domain Services]
-  Services --> Repositories[Database Repository]
-  Repositories --> DB[(PostgreSQL)]
-  Services --> Integrations[Optional External Integrations]
-  Integrations --> Providers[AI / Search / Minecraft APIs]
-  Client --> Core[Branding / Config / Health / Errors]
+    A[Discord Gateway] --> B[VEXORA Client]
+    B --> C[Command and Event Loaders]
+    C --> D[Slash / Prefix / Hybrid Commands]
+    D --> E[Domain Services]
+    E --> F[(PostgreSQL)]
+    E --> G[Optional Integrations]
+    G --> H[AI Providers]
+    G --> I[Search / Minecraft Services]
+    B --> J[Core Configuration and Branding]
 ```
 
-## Requirements
+## 🧰 Requirements
 
-- Node.js 22 LTS or newer (required by `package.json`)
-- npm
-- A Discord application and bot token
-- PostgreSQL if using database-backed features
+| Requirement | Supported setup |
+|---|---|
+| Runtime | Node.js 22 or newer |
+| Package manager | npm |
+| Discord library | discord.js 14 |
+| Database | PostgreSQL for database-backed modules |
+| Credentials | Discord bot token and application ID |
 
-## Installation
+Check your runtime:
 
 ```bash
-git clone <your-Vexora-repository-url>
-cd vexora
-npm install
-cp .env.example .env
-# Edit .env with your credentials before starting
-npm start
+node --version
+npm --version
 ```
 
-Edit `.env` with your own credentials. Never commit the `.env` file. Configure only the integrations you intend to use.
+## ⚡ Getting started
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/aquin-anil/vexora.git
+cd vexora
+```
+
+### 2. Install dependencies
+
+```bash
+npm install
+```
+
+### 3. Create your environment file
+
+Linux / macOS:
+
+```bash
+cp .env.example .env
+```
+
+Windows PowerShell:
+
+```powershell
+Copy-Item .env.example .env
+```
+
+### 4. Configure your bot
+
+Open `.env` and enter your own Discord application credentials and the settings required by the modules you plan to use. Configure PostgreSQL for database-backed features and add provider keys only for integrations you intend to enable.
+
+### 5. Run VEXORA
 
 ```bash
 npm run check
@@ -87,45 +189,132 @@ npm test
 npm start
 ```
 
-## Environment configuration
+> [!IMPORTANT]
+> Never upload your real `.env` file, bot token, database URL, API keys or webhook secrets to GitHub. Keep credentials in your host's secret/environment-variable settings.
 
-`.env.example` documents the supported configuration keys. At minimum, set `BOT_TOKEN`, `CLIENT_ID` and `OWNER_ID`/`OWNER_IDS`. Set `DATABASE_URL` for database-backed features and provider keys only for integrations you enable. Keep all secrets private and rotate any credential that has ever been exposed.
+## ⚙️ Configuration
 
-## Commands
+The complete variable template is maintained in [`.env.example`](.env.example). The groups below provide a quick guide; use the template as the source of truth for exact variable names.
 
-Vexora contains a large command collection. Use `/help` in Discord for the live command list, or inspect `src/commands` and `src/hybrid` for command implementations. Exact command availability depends on Discord application command registration and the permissions/intents configured for your bot.
+| Configuration group | Purpose |
+|---|---|
+| Discord core | Bot token, application ID, owner IDs, prefix and presence |
+| PostgreSQL | Database URL and SSL / sync options |
+| AI router | Default provider, provider order, token and memory limits |
+| AI providers | Optional provider API keys and model names |
+| Web search | Optional search provider key |
+| Ticket workflows | Inactivity, SLA and AI first-response settings |
+| Minecraft bridge | Server host, port and bridge secret |
+| Studio bridge | Webhook secret and optional origin |
 
-## Deployment
+<details>
+  <summary><strong>View configuration safety checklist</strong></summary>
 
-1. Provision a supported Node.js runtime and PostgreSQL database (if required).
-2. Configure the environment variables in your hosting provider's secret manager.
-3. Install dependencies with `npm ci` when a lockfile is available, otherwise `npm install`.
-4. Run `npm run check` and `npm test`.
-5. Start with `npm start` and monitor logs and Discord gateway status.
-6. Enable only the Discord intents and permissions required by the features you use.
+- [ ] Copy `.env.example` to `.env`.
+- [ ] Set your own Discord bot token and application/client ID.
+- [ ] Set owner ID values for the bot's owner-only features.
+- [ ] Configure PostgreSQL if you are using database-backed modules.
+- [ ] Add only the API keys for integrations you enable.
+- [ ] Replace example secrets with strong, unique values.
+- [ ] Confirm `.env` is excluded from version control.
 
-No hosting provider or production deployment is included with this source archive.
+</details>
 
-## Screenshots
+## ⌨️ Commands
 
-Screenshots have not yet been supplied for this repository. Add verified screenshots to `docs/screenshots/` before linking them here.
+VEXORA includes a broad command collection. Use **`/help`** in your Discord server to explore the interactive help centre and see the commands currently available to your bot.
 
-## Changelog
+You can also inspect the implementation in:
 
-See [CHANGELOG.md](CHANGELOG.md).
+- `src/commands` — command modules
+- `src/hybrid` — hybrid command modules
+- `src/events` — Discord event handlers
+- `src/services` — reusable service logic
 
-## Contributing
+Command availability can depend on registration, enabled modules, bot permissions and configured Discord intents.
 
-Read [CONTRIBUTING.md](CONTRIBUTING.md) before opening a pull request.
+## 🚀 Deployment
 
-## Security
+VEXORA can be run anywhere that provides a compatible Node.js runtime and the required environment configuration.
 
-Please report vulnerabilities privately as described in [SECURITY.md](SECURITY.md). Do not publish tokens, database URLs or exploit details in public issues.
+1. Provision Node.js 22 or newer.
+2. Create and configure your environment variables in the hosting provider's secret manager.
+3. Provision PostgreSQL if the modules you enable require persistent storage.
+4. Install dependencies with `npm install` (or `npm ci` when a compatible lockfile is present).
+5. Run `npm run check` and `npm test`.
+6. Set the startup command to `npm start`.
+7. Review runtime logs and confirm the bot connects successfully.
 
-## License and notices
+No hosted service or production deployment is included with this repository.
 
-The repository includes an MIT license file. That file applies only as stated in its text; inherited code and bundled third-party dependencies may carry separate terms. Review `THIRD-PARTY-NOTICES.md` and each dependency's license before redistribution. Permission to rebrand does not by itself establish ownership of every inherited contribution.
+## 📁 Project structure
+
+The source tree is organized around the bot's entry point, commands, events, shared core modules and services. Explore the repository to see the current implementation:
+
+| Location | Purpose |
+|---|---|
+| `index.js` | Root startup entry point |
+| `src/client.js` | Discord client setup |
+| `src/commands` | Command modules |
+| `src/hybrid` | Hybrid command modules |
+| `src/events` | Event handlers |
+| `src/services` | Reusable services |
+| `src/core` | Shared configuration and branding |
+| `scripts` | Project checks |
+| `tests` | Test suite |
+| `assets` | Runtime and visual assets |
+
+## 🧪 Development checks
+
+Run the repository's available checks before submitting changes:
+
+```bash
+npm run check
+npm test
+```
+
+| Script | What it runs |
+|---|---|
+| `npm start` | Starts VEXORA through the root entry point |
+| `npm run check` | Runs the project's syntax / consistency check |
+| `npm test` | Runs the repository test suite |
+
+## 🗺️ Roadmap
+
+This is a living project. Planned improvements should be tracked through GitHub Issues and discussed before implementation.
+
+- [ ] Expand setup and troubleshooting documentation
+- [ ] Add verified screenshots and feature demonstrations
+- [ ] Continue improving command discoverability and help documentation
+- [ ] Expand automated tests for core modules and integrations
+- [ ] Improve contributor documentation and module guides
+
+Have an idea? [Open a feature request](https://github.com/aquin-anil/vexora/issues/new/choose) or start a discussion through the repository.
+
+## 🤝 Contributing
+
+Contributions, bug reports and documentation improvements are welcome.
+
+1. Read [`CONTRIBUTING.md`](CONTRIBUTING.md).
+2. Check existing issues before starting substantial work.
+3. Create a focused branch for your change.
+4. Run the available checks and tests.
+5. Open a pull request with a clear description and relevant context.
+
+## 🔐 Security
+
+Please follow [`SECURITY.md`](SECURITY.md) to report vulnerabilities responsibly. Do not post credentials, private server information or exploit details in public issues.
+
+## 📜 Credits and license
+
+VEXORA is maintained by **[Aquin Anil](https://github.com/aquin-anil)**.
+
+The repository contains an MIT license file. That license applies only as stated in its text; inherited code and bundled third-party components may have separate terms. Review [`THIRD-PARTY-NOTICES.md`](THIRD-PARTY-NOTICES.md) and the relevant dependency licenses before redistribution. Permission to rebrand does not by itself establish ownership of every inherited contribution.
 
 ---
 
-**Vexora** · Created and maintained by [Aquin Anil](https://github.com/aquin-anil) · [Portfolio](https://v0-aquin.vercel.app)
+<div align="center">
+  <p><strong>VEXORA</strong> · A modular toolkit for Discord communities</p>
+  <p><a href="https://github.com/aquin-anil/vexora">Repository</a> · <a href="https://github.com/aquin-anil/vexora/releases">Releases</a> · <a href="https://github.com/aquin-anil">Maintainer</a></p>
+  <sub>Built and maintained by Aquin Anil</sub>
+</div>
