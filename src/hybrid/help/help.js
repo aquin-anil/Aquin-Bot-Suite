@@ -199,14 +199,14 @@ async function createHelpContainer(categoryKey = null, botAvatarURL, userAvatarU
             }
         }
 
-        const allCats = { ...categories, ...extraCategories };
+
         const categoryEntries = Object.entries(allCats);
         const totalCommands = categoryEntries.reduce((sum, [, cat]) => sum + (cat.commands?.length || 0), 0);
-        const featured = ['general', 'moderation', 'tickets', 'automod', 'ai', 'utility']
+        const featured = ['general', 'moderation', 'tickets', 'automod', 'ai', 'misc']
             .filter(key => allCats[key])
             .map(key => {
                 const cat = allCats[key];
-                const emojiStr = cat.catEmoji && emojis[cat.catEmoji] ? emojis[cat.catEmoji] : '•';
+                const emojiKey = categories[key]?.catEmoji || extraCategories[key]?.catEmoji;\n                const emojiStr = emojiKey && emojis[emojiKey] ? emojis[emojiKey] : '•';
                 return `${emojiStr} **${cat.title.replace(/ Commands$/, '')}**  ·  \`${cat.commands.length}\` commands`;
             }).join('\\n\\n');
 
