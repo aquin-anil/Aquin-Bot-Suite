@@ -186,7 +186,9 @@ const extraCategories = {
 
 const allCategories = { ...categories, ...extraCategories };
 
-async function createHelpContainer(categoryKey = null, botAvatarURL, userAvatarURL, clientId, guildId = null, botUsername = 'Bot', client = null) {\n    const { getLiveRegistry } = require('../../lib/helpMenu');\n    const allCats = getLiveRegistry(client);
+async function createHelpContainer(categoryKey = null, botAvatarURL, userAvatarURL, clientId, guildId = null, botUsername = 'Bot', client = null) {
+    const { getLiveRegistry } = require('../../lib/helpMenu');
+    const allCats = getLiveRegistry(client);
     const container = new ContainerBuilder().setAccentColor(0x8B5CF6);
 
     if (!categoryKey) {
@@ -206,18 +208,19 @@ async function createHelpContainer(categoryKey = null, botAvatarURL, userAvatarU
             .filter(key => allCats[key])
             .map(key => {
                 const cat = allCats[key];
-                const emojiKey = categories[key]?.catEmoji || extraCategories[key]?.catEmoji;\n                const emojiStr = emojiKey && emojis[emojiKey] ? emojis[emojiKey] : '•';
+                const emojiKey = categories[key]?.catEmoji || extraCategories[key]?.catEmoji;
+                const emojiStr = emojiKey && emojis[emojiKey] ? emojis[emojiKey] : '•';
                 return `${emojiStr} **${cat.title.replace(/ Commands$/, '')}**  ·  \`${cat.commands.length}\` commands`;
-            }).join('\\n\\n');
+            }).join('\n\n');
 
         const headerSection = new SectionBuilder()
             .addTextDisplayComponents(
-                new TextDisplayBuilder().setContent(`# ✦ ${botUsername} / COMMAND CENTRE\\n-# A cleaner way to explore everything VEXORA can do.`)
+                new TextDisplayBuilder().setContent(`# ✦ ${botUsername} / COMMAND CENTRE\n-# A cleaner way to explore everything VEXORA can do.`)
             )
             .addTextDisplayComponents(
                 new TextDisplayBuilder().setContent(
-                    `**${categoryEntries.length}** modules     **${totalCommands}** commands     **${guildPrefix}** prefix\\n` +
-                    `Browse with the menus below, or use \`/help category:<name>\` for a direct view.\\n` +
+                    `**${categoryEntries.length}** modules     **${totalCommands}** commands     **${guildPrefix}** prefix\n` +
+                    `Browse with the menus below, or use \`/help category:<name>\` for a direct view.\n` +
                     (config.SUPPORT_SERVER ? `[Support server](${config.SUPPORT_SERVER})  ·  ` : '') +
                     `[Developer portfolio](https://v0-aquin.vercel.app)`
                 )
