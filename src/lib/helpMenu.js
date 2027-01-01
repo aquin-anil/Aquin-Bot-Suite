@@ -483,6 +483,79 @@ const registry = {
   },
 };
 
+function getLiveRegistry(client) {
+  const result = {};
+  const metadata = {
+    general: 'General Commands', info: 'Information Commands', stats: 'Server Statistics',
+    moderation: 'Moderation Commands', fun: 'Fun Commands', social: 'Social Commands',
+    roleplay: 'Roleplay Commands', animals: 'Animals & Facts', files: 'Server Exports',
+    giveaway: 'Giveaways', vanity: 'Vanity Roles', j2c: 'Join to Create',
+    automod: 'Auto Moderation', antinuke: 'Anti-Nuke Protection', logging: 'Logging',
+    crypto: 'Crypto', feedback: 'Feedback', blacklist: 'Blacklist',
+    ignore: 'Ignore Controls', media: 'Media', todo: 'To-do',
+    voice: 'Voice Management', ai: 'Artificial Intelligence', autoreact: 'Auto Reactions',
+    welcome: 'Welcome & Farewell', leaderboard: 'Leaderboards', userprofile: 'Profiles',
+    botprofile: 'Bot Profile', pfps: 'Profile Pictures', misc: 'Utilities',
+    conversion: 'Conversions', tracking: 'Tracking', reactionroles: 'Reaction Roles',
+    autopost: 'Auto Posting', tickets: 'Tickets'
+  };
+  const aliases = { information: 'info', utility: 'misc', utilities: 'misc', server: 'general', ticket: 'tickets', profile: 'userprofile', serverprofile: 'botprofile', games: 'fun' };
+  const infer = (name) => {
+    const n = String(name || '').toLowerCase();
+    const groups = {
+      ai: 'ai ask analyse', tickets: 'ticket tickets', automod: 'automod', antinuke: 'antinuke',
+      welcome: 'welcome farewell', moderation: 'moderation ban kick mute unban unmute slowmode lock unlock softban tempban temprole',
+      animals: 'animals cat dog fox duck panda redpanda bird bunny bear pig possum sheep snake squirrel animalfact',
+      conversion: 'conversion kg lb ft cm hexdec dechex strbin binstr binint intbin encode ascii85 rot13 base32 hex',
+      fun: 'fun dare truth meme nitro token hack ship rizz pickup simprate howdumb howgay wizz rickroll texttoemoji',
+      roleplay: 'roleplay hug kiss lick pat slap tickle poke dance cry laugh smile blush wink thumbsup clap bow salute facepalm shrug sleep eat kill run',
+      voice: 'voice', giveaway: 'giveaway', j2c: 'j2c', logging: 'logging', vanity: 'vanity vanityroles',
+      reactionroles: 'reactionroles', autoreact: 'autoreact', autopost: 'autopost', media: 'media',
+      todo: 'todo', leaderboard: 'leaderboard invites', userprofile: 'profile', botprofile: 'server',
+      pfps: 'pfps', files: 'files', ignore: 'ignore', crypto: 'crypto', feedback: 'feedback',
+      misc: 'calc define matrix size afk', info: 'ping botinfo botstats serverinfo userinfo users invite uptime',
+      stats: 'stats', social: 'news google github youtube wikipedia'
+    };
+    for (const [key, names] of Object.entries(groups)) if (names.split(' ').includes(n)) return key;
+    return 'general';
+  };
+  const add = (key, command) => {
+    if (!result[key]) result[key] = { title: metadata[key] || (key.charAt(0).toUpperCase() + key.slice(1) + ' Commands'), commands: [] };
+    if (!result[key].commands.some(item => item.name.toLowerCase() === command.name.toLowerCase())) result[key].commands.push(command);
+  };
+
+  for (const command of client?.commands?.values?.() || []) {
+    let data;
+    try { data = command.data?.toJSON?.(); } catch (_) { data = null; }
+    if (!data?.name) continue;
+    const rawKey = String(command.category || infer(data.name)).toLowerCase();
+    const key = aliases[rawKey] || rawKey;
+    const options = Array.isArray(data.options) ? data.options : [];
+    const subs = options.filter(option => option.type === 1 || option.type === 2);
+    if (subs.length) {
+      for (const sub of subs) {
+        if (sub.type === 2 && Array.isArray(sub.options)) {
+          for (const nested of sub.options.filter(option => option.type === 1)) {
+            add(key, { name: data.name + ' ' + sub.name + ' ' + nested.name, description: nested.description || sub.description || data.description || 'No description provided.' });
+          }
+        } else add(key, { name: data.name + ' ' + sub.name, description: sub.description || data.description || 'No description provided.' });
+      }
+    } else add(key, { name: data.name, description: data.description || command.description || 'No description provided.' });
+  }
+
+  const seen = new Set();
+  for (const command of client?.prefixCommands?.values?.() || []) {
+    if (seen.has(command)) continue;
+    seen.add(command);
+    if (!command.name || client?.commands?.has?.(command.name)) continue;
+    const rawKey = String(command.category || infer(command.name)).toLowerCase();
+    const key = aliases[rawKey] || rawKey;
+    add(key, { name: command.name, description: command.description || 'Prefix command.' });
+  }
+  for (const category of Object.values(result)) category.commands.sort((a, b) => a.name.localeCompare(b.name));
+  return Object.fromEntries(Object.entries(result).sort((a, b) => a[1].title.localeCompare(b[1].title)));
+}
+
 function buildPage(title, cmds, pageIndex, totalPages) {
   const header = totalPages > 1
     ? `### ${title}\n-# Page ${pageIndex + 1}/${totalPages}`
@@ -523,7 +596,7 @@ async function sendHelp(key, interactionOrMessage) {
   }).renderInitial();
 }
 
-module.exports = { sendHelp, registry, buildPage };
+module.exports = { sendHelp, registry, buildPage, getLiveRegistry };
 
 /**
  * Project: Vexora
