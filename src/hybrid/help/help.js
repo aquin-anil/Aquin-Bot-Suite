@@ -186,7 +186,7 @@ const extraCategories = {
 
 const allCategories = { ...categories, ...extraCategories };
 
-async function createHelpContainer(categoryKey = null, botAvatarURL, userAvatarURL, clientId, guildId = null, botUsername = 'Bot') {
+async function createHelpContainer(categoryKey = null, botAvatarURL, userAvatarURL, clientId, guildId = null, botUsername = 'Bot', client = null) {\n    const { getLiveRegistry } = require('../../lib/helpMenu');\n    const allCats = getLiveRegistry(client);
     const container = new ContainerBuilder().setAccentColor(0x8B5CF6);
 
     if (!categoryKey) {
@@ -285,54 +285,47 @@ function parseEmoji(str) {
     return { animated: match[1] === 'a', name: match[2], id: match[3] };
 }
 
-function createSelectMenu(currentCategory = null) {
+function createSelectMenu(currentCategory = null, liveCategories = {}) {
     const selectMenu = new StringSelectMenuBuilder()
         .setCustomId('help_category_select')
-        .setPlaceholder('✦ Browse core command modules');
-
+        .setPlaceholder('✦ Browse live command modules');
     const homeEmoji = parseEmoji(emojis.cat_home);
     selectMenu.addOptions({
         label: 'Home',
-        description: 'Return to the main help page',
+        description: 'Return to the command centre',
         value: 'home',
-        emoji: homeEmoji,
+        ...(homeEmoji ? { emoji: homeEmoji } : {}),
         default: currentCategory === 'home'
     });
-
-    for (const [key, category] of Object.entries(categories)) {
+    Object.entries(liveCategories).slice(0, 24).forEach(([key, category]) => {
         const option = {
-            label: category.name,
-            description: category.description || `${category.commands.length} commands`,
+            label: category.title.replace(/ Commands$/, '').slice(0, 100),
+            description: category.commands.length + ' loaded commands',
             value: key,
             default: currentCategory === key
         };
-        if (category.catEmoji && emojis[category.catEmoji]) {
-            option.emoji = parseEmoji(emojis[category.catEmoji]);
-        }
+        const emojiKey = categories[key]?.catEmoji || extraCategories[key]?.catEmoji;
+        if (emojiKey && emojis[emojiKey]) option.emoji = parseEmoji(emojis[emojiKey]);
         selectMenu.addOptions(option);
-    }
-
+    });
     return new ActionRowBuilder().addComponents(selectMenu);
 }
 
-function createExtraSelectMenu(currentCategory = null) {
+function createExtraSelectMenu(currentCategory = null, liveCategories = {}) {
     const selectMenu = new StringSelectMenuBuilder()
         .setCustomId('help_extra_category_select')
-        .setPlaceholder('Explore more command categories');
-
-    for (const [key, category] of Object.entries(extraCategories)) {
+        .setPlaceholder('Explore additional live modules');
+    Object.entries(liveCategories).slice(24, 49).forEach(([key, category]) => {
         const option = {
-            label: category.name,
-            description: category.description || `${category.commands.length} commands`,
+            label: category.title.replace(/ Commands$/, '').slice(0, 100),
+            description: category.commands.length + ' loaded commands',
             value: key,
             default: currentCategory === key
         };
-        if (category.catEmoji && emojis[category.catEmoji]) {
-            option.emoji = parseEmoji(emojis[category.catEmoji]);
-        }
+        const emojiKey = categories[key]?.catEmoji || extraCategories[key]?.catEmoji;
+        if (emojiKey && emojis[emojiKey]) option.emoji = parseEmoji(emojis[emojiKey]);
         selectMenu.addOptions(option);
-    }
-
+    });
     return new ActionRowBuilder().addComponents(selectMenu);
 }
 
@@ -365,13 +358,13 @@ module.exports = {
 
         if (rawArg) {
             const key = rawArg.toLowerCase();
-            if (registry[key]) {
+            if (registry[key] || allCategories[key]) {
                 return sendHelp(key, interactionOrMessage);
             }
             const matchedKey = Object.keys(allCategories).find(k =>
                 allCategories[k].name.toLowerCase() === key
             );
-            if (matchedKey && registry[matchedKey]) {
+            if (matchedKey && (registry[matchedKey] || allCategories[matchedKey])) {
                 return sendHelp(matchedKey, interactionOrMessage);
             }
         }
