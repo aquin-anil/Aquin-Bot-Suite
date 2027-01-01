@@ -207,7 +207,7 @@ async function createHelpContainer(categoryKey = null, botAvatarURL, userAvatarU
             .map(key => {
                 const cat = allCats[key];
                 const emojiStr = cat.catEmoji && emojis[cat.catEmoji] ? emojis[cat.catEmoji] : '•';
-                return `${emojiStr} **${cat.name}**  ·  \`${cat.commands.length}\` commands\\n-# ${cat.description}`;
+                return `${emojiStr} **${cat.title.replace(/ Commands$/, '')}**  ·  \`${cat.commands.length}\` commands`;
             }).join('\\n\\n');
 
         const headerSection = new SectionBuilder()
@@ -234,12 +234,12 @@ async function createHelpContainer(categoryKey = null, botAvatarURL, userAvatarU
                 '### Explore all modules\\n-# Select a category from either menu. Your selection updates this panel instantly.'
             ));
     } else {
-        const category = allCategories[categoryKey];
+        const category = allCats[categoryKey];
         if (!category) return container;
 
         container
             .addTextDisplayComponents(
-                new TextDisplayBuilder().setContent(`# ✦ ${category.name}\n-# ${category.description || 'Explore commands in this module'}  ·  ${category.commands.length} commands\n-# Choose another module below to switch categories.`)
+                new TextDisplayBuilder().setContent(`# ✦ ${category.title}\n-# ${category.commands.length} commands loaded from the live command registry\n-# Choose another module below to switch categories.`)
             )
             .addSeparatorComponents(new SeparatorBuilder().setSpacing(SeparatorSpacingSize.Small).setDivider(true));
 
@@ -260,7 +260,7 @@ async function createHelpContainer(categoryKey = null, botAvatarURL, userAvatarU
             container.addSectionComponents(commandsSection);
         } else {
             const commandsSection = new SectionBuilder();
-            const commandList = category.commands.map((cmd, index) => `\`${String(index + 1).padStart(2, '0')}\`  **/${cmd}**`).join('\n');
+            const commandList = category.commands.map((cmd, index) => `\`${String(index + 1).padStart(2, '0')}\`  **/${cmd.name}** — ${cmd.description}`).join('\n');
             commandsSection.addTextDisplayComponents(
                 new TextDisplayBuilder().setContent(commandList)
             );
@@ -358,13 +358,13 @@ module.exports = {
 
         if (rawArg) {
             const key = rawArg.toLowerCase();
-            if (registry[key] || allCategories[key]) {
+            if (registry[key] || allCategories[key] || require('../../lib/helpMenu').getLiveRegistry(client)[key]) {
                 return sendHelp(key, interactionOrMessage);
             }
             const matchedKey = Object.keys(allCategories).find(k =>
                 allCategories[k].name.toLowerCase() === key
             );
-            if (matchedKey && (registry[matchedKey] || allCategories[matchedKey])) {
+            if (matchedKey && (registry[matchedKey] || allCategories[matchedKey] || require('../../lib/helpMenu').getLiveRegistry(client)[matchedKey])) {
                 return sendHelp(matchedKey, interactionOrMessage);
             }
         }
