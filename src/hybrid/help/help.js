@@ -187,7 +187,7 @@ const extraCategories = {
 const allCategories = { ...categories, ...extraCategories };
 
 async function createHelpContainer(categoryKey = null, botAvatarURL, userAvatarURL, clientId, guildId = null, botUsername = 'Bot') {
-    const container = new ContainerBuilder().setAccentColor(0x2C2F33);
+    const container = new ContainerBuilder().setAccentColor(0x8B5CF6);
 
     if (!categoryKey) {
         let guildPrefix = config.PREFIX;
@@ -200,44 +200,46 @@ async function createHelpContainer(categoryKey = null, botAvatarURL, userAvatarU
         }
 
         const allCats = { ...categories, ...extraCategories };
-        const categoryList = Object.values(allCats).map(cat => {
-            const emojiStr = cat.catEmoji && emojis[cat.catEmoji] ? emojis[cat.catEmoji] : '•';
-            return `${emojiStr} **${cat.name}**  ·  ${cat.commands.length} commands\n-# ${cat.description}`;
-        }).join('\n\n');
-        const totalCommands = Object.values(allCats).reduce((sum, cat) => sum + (cat.commands?.length || 0), 0);
+        const categoryEntries = Object.entries(allCats);
+        const totalCommands = categoryEntries.reduce((sum, [, cat]) => sum + (cat.commands?.length || 0), 0);
+        const featured = ['general', 'moderation', 'tickets', 'automod', 'ai', 'utility']
+            .filter(key => allCats[key])
+            .map(key => {
+                const cat = allCats[key];
+                const emojiStr = cat.catEmoji && emojis[cat.catEmoji] ? emojis[cat.catEmoji] : '•';
+                return `${emojiStr} **${cat.name}**  ·  \`${cat.commands.length}\` commands\\n-# ${cat.description}`;
+            }).join('\\n\\n');
 
         const headerSection = new SectionBuilder()
             .addTextDisplayComponents(
-                new TextDisplayBuilder().setContent(`# ✦ ${botUsername} · Help Centre\n-# Your command hub — browse modules or select a category below.`)
+                new TextDisplayBuilder().setContent(`# ✦ ${botUsername} / COMMAND CENTRE\\n-# A cleaner way to explore everything VEXORA can do.`)
             )
             .addTextDisplayComponents(
                 new TextDisplayBuilder().setContent(
-                    `**${Object.keys(allCats).length}** modules  ·  **${totalCommands}** listed commands\n` +
-                    `**Server prefix**  \`${guildPrefix}\`   ·   **Change prefix**  \`/setprefix\`\n` +
-                    (config.SUPPORT_SERVER ? `**Need assistance?** [Join the Vexora Support Server](${config.SUPPORT_SERVER})` : '**Support:** Not configured')
+                    `**${categoryEntries.length}** modules     **${totalCommands}** commands     **${guildPrefix}** prefix\\n` +
+                    `Browse with the menus below, or use \`/help category:<name>\` for a direct view.\\n` +
+                    (config.SUPPORT_SERVER ? `[Support server](${config.SUPPORT_SERVER})  ·  ` : '') +
+                    `[Developer portfolio](https://v0-aquin.vercel.app)`
                 )
             );
-        if (botAvatarURL) {
-            headerSection.setThumbnailAccessory(new ThumbnailBuilder().setURL(botAvatarURL));
-        }
+        if (botAvatarURL) headerSection.setThumbnailAccessory(new ThumbnailBuilder().setURL(botAvatarURL));
 
         container
             .addSectionComponents(headerSection)
+            .addSeparatorComponents(new SeparatorBuilder().setSpacing(SeparatorSpacingSize.Large).setDivider(true))
+            .addTextDisplayComponents(new TextDisplayBuilder().setContent('## ✧ Popular modules\\n-# Jump into a commonly used command group.'))
+            .addTextDisplayComponents(new TextDisplayBuilder().setContent(featured))
             .addSeparatorComponents(new SeparatorBuilder().setSpacing(SeparatorSpacingSize.Small).setDivider(true))
-            .addTextDisplayComponents(
-                new TextDisplayBuilder().setContent('## Browse command modules\\n-# Choose a category from either menu to explore its commands.')
-            )
-            .addTextDisplayComponents(
-                new TextDisplayBuilder().setContent(categoryList)
-            )
-            .addSeparatorComponents(new SeparatorBuilder().setSpacing(SeparatorSpacingSize.Small).setDivider(true));
+            .addTextDisplayComponents(new TextDisplayBuilder().setContent(
+                '### Explore all modules\\n-# Select a category from either menu. Your selection updates this panel instantly.'
+            ));
     } else {
         const category = allCategories[categoryKey];
         if (!category) return container;
 
         container
             .addTextDisplayComponents(
-                new TextDisplayBuilder().setContent(`# ${category.name}\n-# ${category.description || 'Explore commands in this module'} · ${category.commands.length} commands`)
+                new TextDisplayBuilder().setContent(`# ✦ ${category.name}\n-# ${category.description || 'Explore commands in this module'}  ·  ${category.commands.length} commands\n-# Choose another module below to switch categories.`)
             )
             .addSeparatorComponents(new SeparatorBuilder().setSpacing(SeparatorSpacingSize.Small).setDivider(true));
 
@@ -258,7 +260,7 @@ async function createHelpContainer(categoryKey = null, botAvatarURL, userAvatarU
             container.addSectionComponents(commandsSection);
         } else {
             const commandsSection = new SectionBuilder();
-            const commandList = category.commands.map((cmd, index) => `**${String(index + 1).padStart(2, '0')}**  \`${cmd}\``).join('\n');
+            const commandList = category.commands.map((cmd, index) => `\`${String(index + 1).padStart(2, '0')}\`  **/${cmd}**`).join('\n');
             commandsSection.addTextDisplayComponents(
                 new TextDisplayBuilder().setContent(commandList)
             );
@@ -286,7 +288,7 @@ function parseEmoji(str) {
 function createSelectMenu(currentCategory = null) {
     const selectMenu = new StringSelectMenuBuilder()
         .setCustomId('help_category_select')
-        .setPlaceholder('↘ Select a module to see');
+        .setPlaceholder('✦ Browse core command modules');
 
     const homeEmoji = parseEmoji(emojis.cat_home);
     selectMenu.addOptions({
@@ -316,7 +318,7 @@ function createSelectMenu(currentCategory = null) {
 function createExtraSelectMenu(currentCategory = null) {
     const selectMenu = new StringSelectMenuBuilder()
         .setCustomId('help_extra_category_select')
-        .setPlaceholder('↘ Select a category to see');
+        .setPlaceholder('Explore more command categories');
 
     for (const [key, category] of Object.entries(extraCategories)) {
         const option = {
