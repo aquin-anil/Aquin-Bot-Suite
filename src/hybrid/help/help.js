@@ -318,7 +318,7 @@ function createExtraSelectMenu(currentCategory = null, liveCategories = {}) {
     const selectMenu = new StringSelectMenuBuilder()
         .setCustomId('help_extra_category_select')
         .setPlaceholder('Explore additional live modules');
-    Object.entries(liveCategories).slice(24, 49).forEach(([key, category]) => {
+    const extraEntries = Object.entries(liveCategories).slice(24, 49);\n    if (!extraEntries.length) return null;\n    extraEntries.forEach(([key, category]) => {
         const option = {
             label: category.title.replace(/ Commands$/, '').slice(0, 100),
             description: category.commands.length + ' loaded commands',
@@ -383,7 +383,7 @@ module.exports = {
         const extraSelectMenuRow = createExtraSelectMenu(null, liveCategories);
 
         container.addActionRowComponents(selectMenuRow);
-        container.addActionRowComponents(extraSelectMenuRow);
+        if (extraSelectMenuRow) container.addActionRowComponents(extraSelectMenuRow);
         container
             .addSeparatorComponents(new SeparatorBuilder().setSpacing(SeparatorSpacingSize.Small).setDivider(true))
             .addTextDisplayComponents(
@@ -421,7 +421,7 @@ module.exports = {
             const newExtraSelectMenu = createExtraSelectMenu(isHome ? null : selectedCategory, liveCategories);
 
             newContainer.addActionRowComponents(newSelectMenu);
-            newContainer.addActionRowComponents(newExtraSelectMenu);
+            if (newExtraSelectMenu) newContainer.addActionRowComponents(newExtraSelectMenu);
             if (isHome) {
                 newContainer
                     .addSeparatorComponents(new SeparatorBuilder().setSpacing(SeparatorSpacingSize.Small).setDivider(true))
