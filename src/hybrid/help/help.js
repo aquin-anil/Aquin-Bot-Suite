@@ -377,9 +377,10 @@ module.exports = {
         const clientId = client.user.id;
         const botUsername = client.user.username;
 
-        const container = await createHelpContainer(null, botAvatarURL, userAvatarURL, clientId, guildId, botUsername);
-        const selectMenuRow = createSelectMenu();
-        const extraSelectMenuRow = createExtraSelectMenu();
+        const liveCategories = require('../../lib/helpMenu').getLiveRegistry(client);
+        const container = await createHelpContainer(null, botAvatarURL, userAvatarURL, clientId, guildId, botUsername, client);
+        const selectMenuRow = createSelectMenu(null, liveCategories);
+        const extraSelectMenuRow = createExtraSelectMenu(null, liveCategories);
 
         container.addActionRowComponents(selectMenuRow);
         container.addActionRowComponents(extraSelectMenuRow);
@@ -415,9 +416,9 @@ module.exports = {
 
             const selectedCategory = selectInteraction.values[0];
             const isHome = selectedCategory === 'home';
-            const newContainer = await createHelpContainer(isHome ? null : selectedCategory, botAvatarURL, userAvatarURL, clientId, guildId, botUsername);
-            const newSelectMenu = createSelectMenu(isHome ? null : selectedCategory);
-            const newExtraSelectMenu = createExtraSelectMenu(isHome ? null : selectedCategory);
+            const newContainer = await createHelpContainer(isHome ? null : selectedCategory, botAvatarURL, userAvatarURL, clientId, guildId, botUsername, client);
+            const newSelectMenu = createSelectMenu(isHome ? null : selectedCategory, liveCategories);
+            const newExtraSelectMenu = createExtraSelectMenu(isHome ? null : selectedCategory, liveCategories);
 
             newContainer.addActionRowComponents(newSelectMenu);
             newContainer.addActionRowComponents(newExtraSelectMenu);
