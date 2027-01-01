@@ -318,7 +318,9 @@ function createExtraSelectMenu(currentCategory = null, liveCategories = {}) {
     const selectMenu = new StringSelectMenuBuilder()
         .setCustomId('help_extra_category_select')
         .setPlaceholder('Explore additional live modules');
-    const extraEntries = Object.entries(liveCategories).slice(24, 49);\n    if (!extraEntries.length) return null;\n    extraEntries.forEach(([key, category]) => {
+    const extraEntries = Object.entries(liveCategories).slice(24, 49);
+    if (!extraEntries.length) return null;
+    extraEntries.forEach(([key, category]) => {
         const option = {
             label: category.title.replace(/ Commands$/, '').slice(0, 100),
             description: category.commands.length + ' loaded commands',
