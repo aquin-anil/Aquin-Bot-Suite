@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900">
+<defs>
+ <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff"/><stop offset=".42" stop-color="#d8d4ef"/><stop offset="1" stop-color="#8c83ad"/></linearGradient>
+ <linearGradient id="violet" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f1a5ff"/><stop offset=".5" stop-color="#9b42ff"/><stop offset="1" stop-color="#4d31c9"/></linearGradient>
+ <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#7df5ff"/><stop offset="1" stop-color="#4975ff"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="13" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <filter id="soft"><feGaussianBlur stdDeviation="34"/></filter>
+</defs>
+<rect width="1200" height="900" rx="38" fill="#07040f"/>
+<ellipse cx="600" cy="430" rx="480" ry="360" fill="#7825d8" opacity=".18" filter="url(#soft)"/>
+<g fill="none" stroke="#9c4cff" opacity=".8" filter="url(#glow)"><ellipse cx="600" cy="385" rx="430" ry="260" stroke-width="5" transform="rotate(-12 600 385)"/><path d="M130 490Q-5 350 225 250M1010 260Q1200 190 1070 475" stroke-width="4"/></g>
+<g fill="none" stroke="#8d5bff" opacity=".4"><circle cx="600" cy="360" r="285" stroke-width="2"/><circle cx="600" cy="360" r="310" stroke-width="1" stroke-dasharray="5 15"/></g>
+<g filter="url(#glow)">
+ <path d="M385 230L335 150L455 195L505 120L600 190L695 120L745 195L865 150L815 230Z" fill="url(#violet)" stroke="#e6a5ff" stroke-width="8" stroke-linejoin="round"/>
+ <path d="M600 105L630 155L600 188L570 155Z" fill="#e9c7ff" stroke="#fff" stroke-width="4"/>
+</g>
+<path d="M380 320Q375 225 470 205L730 205Q825 225 820 320L860 475Q830 590 600 620Q370 590 340 475Z" fill="#100b22" stroke="url(#violet)" stroke-width="10"/>
+<path d="M420 335Q415 230 600 220Q785 230 780 335L825 475Q720 575 600 580Q480 575 375 475Z" fill="#090711" stroke="#6d4aa6" stroke-width="7"/>
+<path d="M405 340Q600 170 795 340L830 470Q720 565 600 580Q480 565 370 470Z" fill="#16102b" stroke="#a65cff" stroke-width="8"/>
+<path d="M385 355Q600 170 815 355L780 445Q600 390 420 445Z" fill="#080610"/>
+<path d="M465 420L555 455L505 470Z M735 420L645 455L695 470Z" fill="#c98aff" filter="url(#glow)"/>
+<path d="M470 505Q600 565 730 505" fill="none" stroke="#7447b5" stroke-width="7"/>
+<g fill="none" stroke-width="16"><path d="M365 340Q310 325 315 420L345 475" stroke="url(#violet)"/><path d="M835 340Q890 325 885 420L855 475" stroke="url(#cyan)"/></g>
+<g fill="#151027" stroke="#9d69ff" stroke-width="7"><rect x="300" y="330" width="70" height="160" rx="30"/><rect x="830" y="330" width="70" height="160" rx="30"/></g>
+<g filter="url(#glow)"><path d="M100 570L210 520L270 560L930 560L990 520L1100 570L1030 690L170 690Z" fill="#110b20" stroke="url(#violet)" stroke-width="8"/></g>
+<text x="600" y="665" font-family="Arial,sans-serif" font-size="126" font-weight="900" letter-spacing="-7" text-anchor="middle" fill="url(#metal)" stroke="#25163d" stroke-width="5" paint-order="stroke">VEXORA</text>
+<text x="600" y="740" font-family="Arial,sans-serif" font-size="34" font-weight="700" letter-spacing="15" text-anchor="middle" fill="#eee9ff">DISCORD BOT</text>
+<path d="M270 725H430M770 725H930" stroke="#9e73dc" stroke-width="3"/>
+<text x="600" y="800" font-family="Arial,sans-serif" font-size="19" letter-spacing="8" text-anchor="middle" fill="#bba9d6">MODERATE  •  ENGAGE  •  AUTOMATE  •  MORE</text>
+<g fill="#a66aff"><circle cx="150" cy="230" r="4"/><circle cx="1040" cy="300" r="5"/><circle cx="230" cy="780" r="3"/><circle cx="980" cy="780" r="3"/></g>
+</svg>
